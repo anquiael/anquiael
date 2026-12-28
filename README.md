@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://anquiael.dev/logo.png" alt="Anquiael" width="120" />
+<img src="logo.png" alt="Anquiael" width="120" />
 
 # Jordan · Anquiael
 
